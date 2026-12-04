@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /settings
+Disallow: /students
+Disallow: /attendance
+Disallow: /quran
+Disallow: /evaluations
+Disallow: /exams
+Disallow: /teachers
+Disallow: /classes
+Disallow: /parents
+Disallow: /announcements
+Disallow: /fees
+Disallow: /reports
+
+Sitemap: https://iqrahub.so/sitemap.xml

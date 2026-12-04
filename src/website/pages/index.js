@@ -1,0 +1,9 @@
+export { default as HomePage } from './HomePage';
+export { default as FeaturesPage } from './FeaturesPage';
+export { default as SolutionsPage } from './SolutionsPage';
+export { default as PricingPage } from './PricingPage';
+export { default as AboutPage } from './AboutPage';
+export { default as ContactPage } from './ContactPage';
+export { default as RequestDemoPage } from './RequestDemoPage';
+export { default as PrivacyPolicyPage } from './PrivacyPolicyPage';
+export { default as TermsPage } from './TermsPage';
